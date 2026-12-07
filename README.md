@@ -9,6 +9,7 @@ Construyo herramientas que funcionan solas: bots, integraciones con APIs, report
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | [btc-ciclo-bot](https://github.com/AlanDavidLR/btc-ciclo-bot) | Bot en modo papel con backtest de 9 años, pruebas automáticas y avisos por Telegram | Python, pandas, pytest |
+| [reporte-ventas-excel](https://github.com/AlanDavidLR/reporte-ventas-excel) | Convierte un archivo de ventas en un reporte de Excel con gráficas y validación de datos | Python, pandas, pytest |
 | [DiabetesControl](https://github.com/AlanDavidLR/DiabetesControl) | App Android para el control de glucosa, peso, medicamentos y citas | Java, PHP, MySQL |
 | [AplicacionBiometrica](https://github.com/AlanDavidLR/AplicacionBiometrica) | Inicio de sesión con huella en Android | Java |
 | [Papeleria-Acuario](https://github.com/AlanDavidLR/Papeleria-Acuario) | Sitio web con inicio de sesión y base de datos | HTML, PHP |
